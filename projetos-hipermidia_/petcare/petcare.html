@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetCare - Cadastro e Agenda</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+
+<body>
+    <header>
+        <div class="header-container">
+            <div class="header-topo">
+                <img src="img/bb.png" alt="Logo PetCare" class="logo">
+                <h1>PetCare PetShop</h1>
+            </div>
+
+            <nav>
+                <a href="index.html">Início</a>
+                <a href="petcare.html">Cadastro e Agendamento</a>
+            </nav>
+        </div>
+    </header>
+
+
+
+    <main> <!--------------------------------------------------------------------------------------->
+        <section>
+            <h2>Cadastro de Pets e Tutores</h2>
+
+            <form id="form-pet">
+
+                <div class="grupo-input">
+
+                    <label>Nome do pet:</label>
+                    <input type="text" id="nome_pet" required>
+
+                </div>
+
+                <div class="grupo-input">
+
+                    <label>Espécie:</label>
+                    <select id="especie_pet" required>
+                        <option value="">Selecione</option>
+                        <option value="cachorro">Cachorro</option>
+                        <option value="gato">Gato</option>
+                        <option value="reptil">Réptil</option>
+                        <option value="ave">Ave</option>
+                        <option value="roedor">Roedor</option>
+                        <option value="peixe">Peixe</option>
+                        <option value="invertebrado">Invertebrado</option>
+                    </select>
+
+                </div>
+
+                <div class="grupo-input">
+
+                    <label>Raça do pet:</label>
+                    <input type="text" id="raca_pet" required>
+
+                </div>
+
+                <div class="grupo-input">
+
+                    <label>Idade:</label>
+
+                    <div class="linha-idade">
+
+                        <input type="number" id="anos_pet" min="0" placeholder="anos">
+                        <!--placeholder: nome dentro do campo-->
+                        <span>anos</span> <!--nome aparece ao lado do campo-->
+
+                        <input type="number" id="meses_pet" min="0" placeholder="meses">
+                        <!--placeholder: nome dentro do campo-->
+                        <span>meses</span> <!--nome aparece ao lado do campo-->
+
+                    </div>
+
+                </div>
+
+                <div class="grupo-input">
+
+                    <label>Nome do tutor:</label>
+                    <input type="text" id="nome_tutor" required>
+
+                </div>
+
+                <div class="grupo-input">
+
+                    <label>Telefone:</label>
+                    <input type="tel" id="telefone_tutor" placeholder="99 99999-9999" required>
+
+                </div>
+
+                <div class="grupo-input">
+
+                    <label><input type="checkbox" name="servicos" value="banho"> Banho</label>
+                    <!--o label liga um texto a um campo-->
+                    <label><input type="checkbox" name="servicos" value="tosa"> Tosa</label>
+                    <!--o name especifica um grupo de seleçao-->
+                    <label><input type="checkbox" name="servicos" value="consulta"> Consulta</label>
+                    <label><input type="checkbox" name="servicos" value="vacina"> Vacina</label>
+
+                </div>
+
+                <div class="grupo-input">
+
+                    <label>Data:</label>
+                    <input type="date" id="data_agendamento" required>
+
+                </div>
+
+                <button type="submit">Salvar</button>
+
+
+
+            </form>
+
+
+        </section>
+
+        <section>
+            <h2>PetAmigos</h2>
+
+            <div class="filtros">
+                <label>
+                    Espécie:
+                    <select id="filtro_especie">
+                        <option value="">Todas</option>
+                        <option value="cachorro">Cachorro</option>
+                        <option value="gato">Gato</option>
+                        <option value="reptil">Réptil</option>
+                        <option value="ave">Ave</option>
+                        <option value="roedor">Roedor</option>
+                        <option value="peixe">Peixe</option>
+                        <option value="invertebrado">Invertebrado</option>
+                    </select>
+                </label>
+
+                <label>
+                    Serviço:
+                    <select id="filtro_servico">
+                        <option value="">Todos</option>
+                        <option value="banho">Banho</option>
+                        <option value="tosa">Tosa</option>
+                        <option value="consulta">Consulta</option>
+                        <option value="vacina">Vacina</option>
+                    </select>
+                </label>
+
+                <label>
+                    Data:
+                    <input type="date" id="filtro_data">
+                </label>
+
+
+                <label>
+                    Ordenar:
+                    <select id="filtro_ordem">
+                        <option value="az">A → Z</option>
+                        <option value="za">Z → A</option>
+                    </select>
+                </label>
+
+
+
+            </div>
+
+
+            <table id="tabela_pets">
+                <thead>
+                    <tr>
+                        <th>Pet</th>
+                        <th>Espécie</th>
+                        <th>Tutor</th>
+                        <th>Serviços</th>
+                        <th>Data agendamento</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody></tbody>
+
+
+            </table>
+
+
+        </section>
+    </main>
+
+
+    <script src="js/main.js"></script>
+    <!--------------------------------------------------------------------------------------->
+</body>
+
+</html>
